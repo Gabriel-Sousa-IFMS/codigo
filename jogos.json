@@ -1,0 +1,34 @@
+[
+  {
+    "classe": "turbo-battle",
+    "nome": "Turbo Battle",
+    "imagem": "turboBattle",
+    "descricao": "Um jogo de batalha entre jogadores, no qual cada um utiliza cartas para atacar o adversário, se defender e criar combos.",
+    "objetivo": "Ser o último jogador com pontos de vida.",
+    "regras": "Cada jogador começa com 20 pontos de vida. Pode jogar cartas de Ataque, Defesa, Especial ou Combo. Ataque 5 causa 5 de dano. Defesa 3 reduz 3 de dano. Ataque Duplo permite dois ataques menores. Fogo + Energia = Ataque Turbo."
+  },
+  {
+    "classe": "royal-deck",
+    "nome": "Royal Deck",
+    "imagem": "royal",
+    "descricao": "O jogo mais estratégico e elegante da Turbo Deck.",
+    "objetivo": "Conseguir mais Pontos de Reino ao final da partida.",
+    "regras": "Monte o reino mais poderoso. Existem cartas de Reis, Castelos, Cavaleiros, Tesouros e Relíquias. Cada carta possui Valor, Tipo e Habilidade. Combinações geram bônus de pontos. Rei + 2 Castelos concede pontos extras."
+  },
+  {
+    "classe": "speed-cards",
+    "nome": "Speed Cards",
+    "imagem": "speed",
+    "descricao": "Um jogo extremamente rápido onde todos jogam ao mesmo tempo.",
+    "objetivo": "Ser o primeiro jogador a ficar sem cartas.",
+    "regras": "Não existem turnos tradicionais. Todos jogam simultaneamente. Pode jogar mesma cor ou mesmo número. Turbo permite jogar novamente. Reversão muda a direção da partida. Explosão faz todos comprarem uma carta. Freio interrompe temporariamente a sequência."
+  },
+  {
+    "classe": "chaos-deck",
+    "nome": "Chaos Deck",
+    "imagem": "chaos",
+    "descricao": "Um jogo baseado em blefe, efeitos surpresa e mudanças repentinas.",
+    "objetivo": "Conseguir 10 pontos de caos antes dos outros jogadores.",
+    "regras": "Roubo: roube uma carta de outro jogador. Troca-Troca: todos passam suas cartas para o jogador ao lado. Caos Total: todos descartam uma carta. Blefe: declare um efeito sem revelar a carta. Falso Alarme: faça parecer que possui determinada carta. O adversário pode acreditar ou desafiar. Se você mentir, perde pontos. Se estiver falando a verdade, o adversário recebe penalidade."
+  }
+]   
